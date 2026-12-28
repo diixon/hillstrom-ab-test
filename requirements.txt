@@ -3,3 +3,4 @@ scipy
 pytest
 PyYAML
 xlsxwriter
+matplotlib

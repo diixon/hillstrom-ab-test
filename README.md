@@ -18,6 +18,12 @@ Downloads the CSV (no account, no API key), writes `reports/results.json`,
 
 ## The result
 
+![Visit rate by arm, with 95% Wilson intervals](docs/evidence/visit-rate-by-arm.png)
+
+The chart is generated from `reports/results.json` by `python3 scripts/make_chart.py`; it is
+not drawn by hand, and it cannot disagree with the table below.
+
+
 | Arm | n | Visit rate | Conversion rate | Spend per customer |
 | --- | --- | --- | --- | --- |
 | Mens E-Mail | 21,307 | 18.28% | 1.253% | $1.423 |

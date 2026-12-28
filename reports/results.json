@@ -1,0 +1,369 @@
+{
+  "source": "http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+  "rows": 64000,
+  "arms": {
+    "Mens E-Mail": {
+      "n": 21307,
+      "visit_rate": 0.1828,
+      "conversion_rate": 0.01253,
+      "spend_per_customer": 1.423
+    },
+    "Womens E-Mail": {
+      "n": 21387,
+      "visit_rate": 0.1514,
+      "conversion_rate": 0.00884,
+      "spend_per_customer": 1.077
+    },
+    "No E-Mail": {
+      "n": 21306,
+      "visit_rate": 0.1062,
+      "conversion_rate": 0.00573,
+      "spend_per_customer": 0.653
+    }
+  },
+  "srm": {
+    "chi2": 0.203,
+    "p_value": 0.9037,
+    "pass": true
+  },
+  "primary": {
+    "metric": "visit rate",
+    "control": "No E-Mail",
+    "treatment": "Mens E-Mail",
+    "control_rate": 0.1062,
+    "treatment_rate": 0.1828,
+    "difference": 0.0766,
+    "relative_lift": 0.7214,
+    "z": 22.486,
+    "p_value": 0.0,
+    "ci_low": 0.07,
+    "ci_high": 0.0832,
+    "significant": true
+  },
+  "secondary": {
+    "metric": "conversion rate",
+    "control_rate": 0.00573,
+    "treatment_rate": 0.01253,
+    "difference": 0.00681,
+    "z": 7.385,
+    "p_value": 0.0,
+    "ci_low": 0.00501,
+    "ci_high": 0.00864,
+    "significant": true
+  },
+  "power": {
+    "target_relative_lift": 0.1,
+    "alpha": 0.05,
+    "power": 0.8,
+    "required_per_arm": 13794,
+    "actual_per_arm": 21307,
+    "achieved_power": 0.936,
+    "underpowered_for_target": false
+  },
+  "balance": [
+    {
+      "covariate": "zip_code",
+      "chi2": 2.872,
+      "p_value": 0.5795,
+      "balanced": true
+    },
+    {
+      "covariate": "channel",
+      "chi2": 3.632,
+      "p_value": 0.458,
+      "balanced": true
+    },
+    {
+      "covariate": "newbie",
+      "chi2": 0.137,
+      "p_value": 0.9339,
+      "balanced": true
+    },
+    {
+      "covariate": "history_segment",
+      "chi2": 13.153,
+      "p_value": 0.358,
+      "balanced": true
+    },
+    {
+      "covariate": "mens",
+      "chi2": 0.796,
+      "p_value": 0.6717,
+      "balanced": true
+    },
+    {
+      "covariate": "womens",
+      "chi2": 0.633,
+      "p_value": 0.7289,
+      "balanced": true
+    }
+  ],
+  "segments": [
+    {
+      "segment": "history_segment",
+      "level": "1) $0 - $100",
+      "control_rate": 0.0849,
+      "treated_rate": 0.1534,
+      "difference": 0.0686,
+      "ci_low": 0.0584,
+      "ci_high": 0.0788,
+      "p_value": 0.0,
+      "n_control": 7612,
+      "n_treated": 7724,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "history_segment",
+      "level": "2) $100 - $200",
+      "control_rate": 0.091,
+      "treated_rate": 0.1601,
+      "difference": 0.0691,
+      "ci_low": 0.0559,
+      "ci_high": 0.0824,
+      "p_value": 0.0,
+      "n_control": 4836,
+      "n_treated": 4691,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "history_segment",
+      "level": "3) $200 - $350",
+      "control_rate": 0.1264,
+      "treated_rate": 0.2108,
+      "difference": 0.0844,
+      "ci_low": 0.0682,
+      "ci_high": 0.1005,
+      "p_value": 0.0,
+      "n_control": 4044,
+      "n_treated": 4090,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "history_segment",
+      "level": "4) $350 - $500",
+      "control_rate": 0.1502,
+      "treated_rate": 0.2394,
+      "difference": 0.0892,
+      "ci_low": 0.0654,
+      "ci_high": 0.1129,
+      "p_value": 0.0,
+      "n_control": 2124,
+      "n_treated": 2097,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "history_segment",
+      "level": "5) $500 - $750",
+      "control_rate": 0.1096,
+      "treated_rate": 0.2085,
+      "difference": 0.099,
+      "ci_low": 0.074,
+      "ci_high": 0.124,
+      "p_value": 0.0,
+      "n_control": 1652,
+      "n_treated": 1597,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "history_segment",
+      "level": "6) $750 - $1,000",
+      "control_rate": 0.1543,
+      "treated_rate": 0.2158,
+      "difference": 0.0615,
+      "ci_low": 0.0187,
+      "ci_high": 0.104,
+      "p_value": 0.0049,
+      "n_control": 622,
+      "n_treated": 644,
+      "q_value_bh": 0.0049,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "history_segment",
+      "level": "7) $1,000 +",
+      "control_rate": 0.1659,
+      "treated_rate": 0.2629,
+      "difference": 0.0971,
+      "ci_low": 0.0428,
+      "ci_high": 0.1502,
+      "p_value": 0.00049,
+      "n_control": 416,
+      "n_treated": 464,
+      "q_value_bh": 0.00052,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "channel",
+      "level": "Multichannel",
+      "control_rate": 0.1285,
+      "treated_rate": 0.2115,
+      "difference": 0.0829,
+      "ci_low": 0.0626,
+      "ci_high": 0.1033,
+      "p_value": 0.0,
+      "n_control": 2606,
+      "n_treated": 2577,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "channel",
+      "level": "Phone",
+      "control_rate": 0.0872,
+      "treated_rate": 0.1628,
+      "difference": 0.0756,
+      "ci_low": 0.0662,
+      "ci_high": 0.0851,
+      "p_value": 0.0,
+      "n_control": 9327,
+      "n_treated": 9240,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "channel",
+      "level": "Web",
+      "control_rate": 0.1189,
+      "treated_rate": 0.1944,
+      "difference": 0.0756,
+      "ci_low": 0.0652,
+      "ci_high": 0.0859,
+      "p_value": 0.0,
+      "n_control": 9373,
+      "n_treated": 9490,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "zip_code",
+      "level": "Rural",
+      "control_rate": 0.1536,
+      "treated_rate": 0.227,
+      "difference": 0.0734,
+      "ci_low": 0.0542,
+      "ci_high": 0.0925,
+      "p_value": 0.0,
+      "n_control": 3139,
+      "n_treated": 3243,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "zip_code",
+      "level": "Surburban",
+      "control_rate": 0.099,
+      "treated_rate": 0.1734,
+      "difference": 0.0743,
+      "ci_low": 0.0647,
+      "ci_high": 0.084,
+      "p_value": 0.0,
+      "n_control": 9625,
+      "n_treated": 9501,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "zip_code",
+      "level": "Urban",
+      "control_rate": 0.0968,
+      "treated_rate": 0.1765,
+      "difference": 0.0796,
+      "ci_low": 0.0694,
+      "ci_high": 0.0899,
+      "p_value": 0.0,
+      "n_control": 8542,
+      "n_treated": 8563,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "newbie",
+      "level": "0",
+      "control_rate": 0.1337,
+      "treated_rate": 0.2116,
+      "difference": 0.0778,
+      "ci_low": 0.0677,
+      "ci_high": 0.0879,
+      "p_value": 0.0,
+      "n_control": 10611,
+      "n_treated": 10621,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "newbie",
+      "level": "1",
+      "control_rate": 0.0788,
+      "treated_rate": 0.1541,
+      "difference": 0.0753,
+      "ci_low": 0.0668,
+      "ci_high": 0.0839,
+      "p_value": 0.0,
+      "n_control": 10695,
+      "n_treated": 10686,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "recency_band",
+      "level": "1-3 months",
+      "control_rate": 0.1378,
+      "treated_rate": 0.2228,
+      "difference": 0.085,
+      "ci_low": 0.0727,
+      "ci_high": 0.0972,
+      "p_value": 0.0,
+      "n_control": 7438,
+      "n_treated": 7469,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "recency_band",
+      "level": "10-12 months",
+      "control_rate": 0.079,
+      "treated_rate": 0.1494,
+      "difference": 0.0704,
+      "ci_low": 0.0573,
+      "ci_high": 0.0836,
+      "p_value": 0.0,
+      "n_control": 4403,
+      "n_treated": 4477,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "recency_band",
+      "level": "4-6 months",
+      "control_rate": 0.1057,
+      "treated_rate": 0.1813,
+      "difference": 0.0755,
+      "ci_low": 0.0614,
+      "ci_high": 0.0896,
+      "p_value": 0.0,
+      "n_control": 4766,
+      "n_treated": 4673,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    },
+    {
+      "segment": "recency_band",
+      "level": "7-9 months",
+      "control_rate": 0.0819,
+      "treated_rate": 0.1523,
+      "difference": 0.0704,
+      "ci_low": 0.0574,
+      "ci_high": 0.0833,
+      "p_value": 0.0,
+      "n_control": 4699,
+      "n_treated": 4688,
+      "q_value_bh": 0.0,
+      "significant_after_bh": true
+    }
+  ]
+}
