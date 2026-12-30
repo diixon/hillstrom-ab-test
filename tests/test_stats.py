@@ -1,5 +1,4 @@
 """Known-value tests for the formulas. Each test pins a number a reader can recompute."""
-import math
 
 import pytest
 
